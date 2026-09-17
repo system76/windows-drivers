@@ -41,6 +41,8 @@ there, please contact support for Windows driver information.
 - [Oryx Pro (oryp10)](./drivers/intel/adl-p)
 - [Oryx Pro (oryp11)](./drivers/intel/rpl-uph)
 - [Oryx Pro (oryp12)](./drivers/intel/rpl-hx)
+- [Oryx Pro (oryp13)](#oryx-pro-oryp13)
+- [Oryx Pro (oryp14)](#oryx-pro-oryp14)
 - [Pangolin 12 (pang12)](#pangolin-pang12)
 - [Pangolin 13 (pang13)](#pangolin-pang13)
 - [Pangolin 14 (pang14)](#pangolin-pang14)
@@ -226,6 +228,16 @@ there, please contact support for Windows driver information.
 - [Intel WiFi Driver](./drivers/wifi-phwfw01690_21.110.1.1_g.zip)
   - Download the ZIP file, extract, and run `UWD/Win64/Installer/WirelessSetup.exe`
 - Other drivers are installed automatically through Windows Update
+
+### Oryx Pro (oryp13)
+
+- [AMD Chipset driver](./drivers/oryp13.zip)
+  - Download the ZIP file, extract, and run `chipset/AMD_Chipset_Software.exe`
+
+### Oryx Pro (oryp14)
+
+- [AMD Chipset driver](./drivers/oryp14.zip)
+  - Download the ZIP file, extract, and run `chipset/AMD_Chipset_Software.exe`
 
 ### Pangolin (pang12)
 
